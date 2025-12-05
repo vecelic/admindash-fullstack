@@ -8,7 +8,7 @@
 
 > A modern, responsive dashboard application designed to visualize business metrics, manage customer data, and track orders in real-time. Built with a decoupled architecture using React for the interface and a Node.js/Express REST API for data management.
 
-![Dashboard Preview](./client/public/preview.png) 
+![Dashboard Preview](./preview.png)
 
 ## 🚀 Key Features
 
@@ -102,6 +102,6 @@ To further scale this application, the following features are planned:
 * **Authentication:** Implement JWT (JSON Web Tokens) for secure login and protected routes.
 * **Edit Functionality:** Enable full updating (PUT requests) for customer profiles.
 * **Order Management:** Implement delete functionality for orders to handle failed or erroneous transactions.
-👤 Author
 
+👤 Author
 Bruno Vecelic
